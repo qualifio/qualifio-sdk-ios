@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "QualifioKit",
-            url: "https://mobile.cdn.qualifio.app/libs/ios/1.0.0-beta.1/spm-qualifio.zip",
-            checksum: "0762776194832b06ca48b784b1f4724ba93af091c5860b9145c6fe4f7b2be3e6"
+            url: "https://mobile.cdn.qualifio.app/libs/ios/1.0.0-beta.2/spm-qualifio.zip",
+            checksum: "6f4685c61bbd9546c0736bbfcb449c4f0c6ec5ac3d4e6e8238439e9784b4bcc9"
         ),
     ]
 )
